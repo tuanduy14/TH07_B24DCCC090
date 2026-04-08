@@ -36,6 +36,37 @@
 		component: './RandomUser',
 		icon: 'ArrowsAltOutlined',
 	},
+	{
+  path: '/quan-ly-cong-viec',
+  name: 'Quản lý Công việc',
+  icon: 'CheckSquareOutlined',
+  locale: false,
+  routes: [
+    {
+      path: '/quan-ly-cong-viec',
+      redirect: '/quan-ly-cong-viec/dang-nhap',
+    },
+    {
+      path: '/quan-ly-cong-viec/dang-nhap',
+      name: 'Đăng nhập',
+      locale: false,
+      component: './QuanLyCongViec/DangNhap',
+      hideInMenu: true,
+    },
+    {
+      path: '/quan-ly-cong-viec/danh-sach',
+      name: 'Danh sách công việc',
+      locale: false,
+      component: './QuanLyCongViec/DanhSach',
+    },
+    {
+      path: '/quan-ly-cong-viec/calendar',
+      name: 'Lịch công việc',
+      locale: false,
+      component: './QuanLyCongViec/Calendar',
+    },
+  ],
+},
 
 	// DANH MUC HE THONG
 	// {
